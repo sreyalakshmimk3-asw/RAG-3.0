@@ -1,0 +1,9 @@
+streamlit
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+chromadb
+sentence-transformers
+pypdf
+rank-bm25
